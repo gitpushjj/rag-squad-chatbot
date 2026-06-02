@@ -1,0 +1,1 @@
+This project is a Retrieval-Augmented Generation (RAG) chatbot using the SQuAD dataset as the knowledge base.
